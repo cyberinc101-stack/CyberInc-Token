@@ -1,0 +1,14 @@
+{
+  "name": "cyberinc-metadata",
+  "version": "1.0.0",
+  "description": "CyberInc CYBER token metadata uploader",
+  "scripts": {
+    "add-metadata": "node add_metadata.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "@metaplex-foundation/mpl-token-metadata": "^3.2.1",
+    "@metaplex-foundation/umi": "^0.9.1",
+    "@metaplex-foundation/umi-bundle-defaults": "^0.9.1"
+  }
+}

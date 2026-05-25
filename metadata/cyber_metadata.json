@@ -1,0 +1,30 @@
+{
+  "name": "CyberInc",
+  "symbol": "CYBER",
+  "description": "CYBER is the native token of the CyberInc blockchain ecosystem — powering DeFi, NFTs, smart contracts, and cross-chain applications with speed and ultra-low fees.",
+  "image": "https://YOUR_IPFS_OR_ARWEAVE_LOGO_URI_HERE/cyber_logo.png",
+  "external_url": "https://cyberinc.io",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://YOUR_IPFS_OR_ARWEAVE_LOGO_URI_HERE/cyber_logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "fungible-token",
+    "creators": [
+      {
+        "address": "YOUR_DEPLOYER_WALLET_ADDRESS_HERE",
+        "share": 100
+      }
+    ]
+  },
+  "extensions": {
+    "website": "https://cyberinc.io",
+    "twitter": "https://twitter.com/cyberinc",
+    "telegram": "https://t.me/cyberinc",
+    "discord": "https://discord.gg/cyberinc",
+    "coingeckoId": "cyberinc"
+  }
+}
